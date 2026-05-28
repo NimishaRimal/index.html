@@ -1,0 +1,215 @@
+header{
+    background-color: lightblue;
+    padding:  40px 20px;
+    color:black;
+    text-align: center;
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0,100%);
+    animation: fadeIn 1s ease-in-out;
+}
+section{
+    padding: 10px 15px;
+    margin: auto;
+    max-width:900px;
+    animation: fadeIn 1.3s ease-in-out;
+}
+footer{
+    padding: 10px;
+    text-align: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    backdrop-filter: blur(10px);
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: beige;
+    margin: auto;
+    scroll-behavior: smooth;
+    background: linear-gradient(135deg, #a1c4fd, #c2e9fb, #fbc2eb);
+    color: #333;
+}
+.cards{
+    padding: 10px 15px;
+    border-radius: 15px;
+    background:rgba(255, 255,255, 0.3);
+    transition:0.3s box-shadow 0.3s;
+    backdrop-filter: blur(10px);
+    animation: slideup 0.8s ease forwards;
+    box-shadow:0 10px 20px rgba(0 0 0 0.1);
+    cursor: pointer;
+}
+.cards:hover{
+    transform:translate(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+.projects{
+    gap:calc(20px);
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));    
+    display: grid;
+    flex-wrap: wrap;
+}
+h2{
+    color:darkcyan;
+    padding-bottom:5px;
+    margin-bottom: 20px;
+    display: inline block;
+    border-bottom: 2px solid darkcyan;
+    font-size: 20px;
+    width: 130px;;
+}
+p{
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+a{
+    color: inherit;
+    text-decoration: none;
+}
+nav{
+    position: sticky;
+    display:flex;
+    top:0%;
+    padding:5px 20px;
+    justify-content:space-between;
+    align-items: center;
+    width: 95%;
+    box-shadow: 0 4px 10px rgb(0 0 0 0.1);
+    background-color: lightblue;
+    z-index: 100;
+    color: black;
+}
+nav h1{
+    cursor: pointer;
+    font-size: 1.5rem;
+}
+nav ul{
+    gap: 25px;
+    display: flex;
+    list-style: none;
+}
+nav ul li a {
+    color: whitesmoke;
+    transition: color 0.3s;
+    font-weight: 400;
+}
+nav ul li a:hover{
+    color: yellow;
+}
+@keyframes fadeIn{
+    from{opacity:0; transform: translate(30px);}
+    to{opacity:1; transform:translate(0);}
+    
+}
+        
+header p{
+            font-size: 1.2rem;
+            font-weight: 150;
+        }
+ul{
+    list-style: none;
+    display:flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+ul li{
+    background-color: lightblue;
+    padding: 10px 20px;
+    border-radius: 20px;
+    color: black;
+    font-weight: 400;
+    transition: transform 0.3s;
+}
+ul li:hover{
+transform :scale(1.1) ;
+}
+.profile-pic{
+    height: 200px;
+    width: 200px;
+    border-radius:50%;
+    object-fit: cover;
+    border:5px solid white;
+    box-shadow: 0 0 25px rgba(255, 255,255, 0.3);
+
+    opacity: 0;
+    filter: blur(10px);
+    animation: clear 8s forwards;
+}
+
+@keyframes clear{
+    to{
+        opacity: 1;
+        filter:blur(0);
+    }
+}
+.profile-pic:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+}
+html{
+    scroll-behavior: smooth;
+}
+.typing{
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid white;
+    width:0;
+    animation: typing 4s steps(40,end) forwards, blink 0.7s infinite;
+}
+@keyframes typing{
+    from{width: 0;}
+    to{width:100%}   
+}
+@keyframes blink {
+    50%{border-color:transparent;}
+    
+}
+.contact-section{
+    text-align: center;
+    padding: 60px 20px;
+}
+.contact-form{
+    max-width: 500px;
+    margin:auto;
+    background:rgba(255, 255,255, 0.3);
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+    gap:15px;
+}
+.contact-form input,.contact-form textarea{
+    padding: 10px;
+    border:none;
+    border-radius: 8px;
+    outline: none;
+}
+.contact-form button{
+    padding: 12px;
+    border:none;
+    border-radius: 25px;
+    background-color: #38bdf8;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.contact-form button:hover{
+    background: white;
+    color:black;
+}
+.whatsapp-float{
+   position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    font-size:28px;
+    padding:15px 18px;
+    border-radius:50%;
+    text-decoration:none;
+    box-shadow:0 0 10px rgba(0,0,0,0.3);
+    transition:0.3s;
+}
+
+.whatsapp-float:hover{
+    transform:scale(1.1);
+}
