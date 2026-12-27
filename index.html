@@ -1,80 +1,327 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title> Mine Portfolio</title>
-    <link rel = "Stylesheet" href="mine.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nimisha Rimal - BCA student and aspiring web developer. Explore my skills, projects and coding journey.">
+    <title>Nimisha Rimal | Developer Portfolio</title>
+    <link rel="stylesheet" href="mine.css">
 </head>
+
 <body>
+
+    <!-- Navigation -->
     <nav>
-        <h1>Nimisha Rimal</h1>
+        <h1>Nimisha<span>.</span></h1>
+
         <ul>
             <li><a href="#home">Home</a></li>
             <li><a href="#about">About</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#projects">Projects</a></li>
-            <li><a href="contact.html">Contacts</a></li>
-            <li><a href="Cv.pdf" target="_blank" class="cv-btn">View CV</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="Cv.pdf" target="_blank" class="cv-btn">My CV ↗</a></li>
         </ul>
     </nav>
 
-    <header id="home">
-        <img src="mypic.jpg" class="profile-pic">
-
-        <h1>Welcome To My Website..</h1>
-        <p class="typing">Beginner Frontend Developer | Exploring Web Design & Coding</p>
-    </header>
-
-    <section id="about">
-        <h2>About Me</h2>
-        <p>Hi, I'm Nimisha Rimal! I'm a beginner frontend developer passionate about learning how to build
-        clean, responsive, and interactive websites. Right now, I'm focusing on mastering HTML, CSS, and
-        JavaScript, and I'm excited to explore frameworks like React in the future.
-        </p>
-        <p>
-            I am also learning backend and database technologies like PHP, XML, and SQL to become a full-stack developer.
-            My goal is to keep improving my skills by building small projects, experimenting with new ideas,
-            and sharing my journey online.
-        </p>
-        <p> 
-            I believe that practice, consistency,and curiosity are the keys to becoming a
-            great developer.
-        </p>
-    </section>
-    <section id="skills">
-        <h2>My Skills</h2>
-        <p>Here are the technologies I'm learning and practicing as a Frontend developer:</p>
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>C</li>
-            <li>Java</li>
-            <li>XML</li>
-            <li>PHP(learning)</li>
-            <li>SQL(Database)</li>
-            <li>Git and Github</li>
-            <li>React(learning)</li>
-        </ul>  
-    </section>
-    <section id="projects">
-    <h2>Projects</h2>
-    <div class="projects">
-        <div class="cards">
-        <h3>Project 1</h3>
-        <p>Just preparing it but not finishes yet..</p></div>
-
-        <div class="cards">
-        <h3>Project 2</h3>
-        <p>Under Construction.</p></div>
-
-        <div class="cards">
-        <h3>Project 3</h3>
-        <p>Under Construction and will be updated shortly.</p></div>
-    </div>
-    </section>
-    <footer>
-        <p><b>&copy; 2026 Nimisha Rimal. All rights reserved</b></p>
-    </footer>
     
+<!-- Home Section -->
+<header id="home">
+    <div class="hero-content">
+
+        <p class="intro">HELLO WORLD! 👋</p>
+
+        <h1>Hi, I'm <span>Nimisha Rimal</span></h1>
+
+        <h2>
+            I'm a <span class="typing" id="typing-text">BCA Student</span>
+        </h2>
+
+        <p>
+            I build responsive websites, explore backend development
+            and turn ideas into practical digital solutions.
+            Currently learning, coding and growing every day.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="primary-btn">View My Projects ↗</a>
+            <a href="contact.html" class="secondary-btn">Let's Connect</a>
+        </div>
+
+        <div class="social-links">
+            <a href="https://github.com/NimishaRimal"
+               target="_blank" rel="noopener noreferrer">
+                GitHub ↗
+            </a>
+        </div>
+
+        <div class="developer-status">
+            <span class="status-dot"></span>
+            Open to learning and collaboration
+        </div>
+
+    </div>
+
+    <div class="hero-image">
+
+        <img src="mypic.jpg"
+             alt="Nimisha Rimal"
+             class="profile-pic">
+
+        <div class="terminal-window">
+            <div class="terminal-header">
+                <div class="terminal-dots">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <span>nimisha@developer: ~</span>
+            </div>
+
+            <div class="terminal-body">
+                <p><span class="terminal-purple">const</span> developer = {</p>
+                <p class="terminal-indent">name: <span class="terminal-green">"Nimisha"</span>,</p>
+                <p class="terminal-indent">role: <span class="terminal-green">"Web Developer"</span>,</p>
+                <p class="terminal-indent">learning: <span class="terminal-green">"React"</span>,</p>
+                <p class="terminal-indent">passion: <span class="terminal-green">"Building Projects"</span></p>
+                <p>};</p>
+                <p class="terminal-output">
+                    <span class="terminal-purple">console.log</span>(<span class="terminal-green">"Hello, World!"</span>);
+                </p>
+                <p class="terminal-success">✓ Ready to build something amazing!</p>
+            </div>
+        </div>
+
+    </div>
+</header>
+
+    <!-- About Section -->
+    <section id="about">
+        <p class="section-tag">GET TO KNOW ME</p>
+        <h2>About Me</h2>
+
+        <p>
+            Hi! I'm Nimisha Rimal, a BCA student and aspiring web developer
+            passionate about technology, web design and software development.
+        </p>
+
+        <p>
+            I have been learning HTML, CSS and JavaScript to create
+            responsive and interactive websites. I'm also exploring
+            backend development using PHP and database management with MySQL.
+        </p>
+
+        <p>
+            I enjoy learning through practical projects, solving problems
+            and discovering new technologies. My goal is to continuously
+            improve my skills and grow as a developer.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <p class="section-tag">WHAT I WORK WITH</p>
+        <h2>My Technical Skills</h2>
+
+        <p>Technologies I have learned and am currently exploring.</p>
+        
+<div class="skills-container">
+
+    <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+        <h3>HTML5</h3>
+        <span>Structure</span>
+    </div>
+
+    <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+        <h3>CSS3</h3>
+        <span>Styling</span>
+    </div>
+
+    <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+        <h3>JavaScript</h3>
+        <span>Programming</span>
+    </div>
+
+    <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap">
+        <h3>Bootstrap</h3>
+        <span>Framework</span>
+    </div>
+
+    <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="PHP">
+        <h3>PHP</h3>
+        <span>Backend</span>
+    </div>
+
+    <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL">
+        <h3>MySQL</h3>
+        <span>Database</span>
+    </div>
+
+    <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C">
+        <h3>C</h3>
+        <span>Programming</span>
+    </div>
+
+    <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+        <h3>Java</h3>
+        <span>Programming</span>
+    </div>
+
+    <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xml/xml-original.svg" alt="XML">
+        <h3>XML</h3>
+        <span>Markup</span>
+    </div>
+
+    <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git">
+        <h3>Git & GitHub</h3>
+        <span>Version Control</span>
+    </div>
+
+    <div class="skill-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React">
+        <h3>React</h3>
+        <span>Currently Learning</span>
+    </div>
+
+</div>
+
+        
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <p class="section-tag">WHAT I'VE BUILT</p>
+        <h2>My Projects</h2>
+
+        <p>Some of my practical learning and development work.</p>
+
+        <div class="projects">
+
+            <div class="cards">
+                <div class="project-number">01</div>
+                <h3>SkillSync</h3>
+
+                <p>
+                    A Student Skill Exchange and Collaborative Study Platform
+                    developed using HTML, CSS, JavaScript, PHP and MySQL.
+                    It helps students share skills, exchange learning requests
+                    and schedule study sessions.
+                </p>
+
+                <div class="project-tech">
+                    <span>PHP</span>
+                    <span>MySQL</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <a href="https://github.com/NimishaRimal/SkillSync"
+                   target="_blank" rel="noopener noreferrer">
+                    View on GitHub ↗
+                </a>
+            </div>
+
+            <div class="cards">
+                <div class="project-number">02</div>
+                <h3>Personal Portfolio</h3>
+
+                <p>
+                    My personal portfolio website, created to introduce
+                    myself, showcase my skills and share my development journey.
+                </p>
+
+                <div class="project-tech">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+
+                <a href="https://github.com/NimishaRimal"
+                   target="_blank" rel="noopener noreferrer">
+                    Explore GitHub ↗
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <p class="section-tag">LET'S CONNECT</p>
+        <h2>Have a Project or Idea?</h2>
+
+        <p>
+            I'm always interested in learning, connecting and exploring
+            new opportunities in technology.
+        </p>
+
+        <a href="contact.html" class="primary-btn">Get In Touch ↗</a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Designed & Built by Nimisha Rimal</p>
+
+        <p>
+            <a href="https://github.com/NimishaRimal"
+               target="_blank" rel="noopener noreferrer">GitHub</a>
+            |
+            <a href="Cv.pdf" target="_blank">Resume</a>
+        </p>
+
+        <p>© 2026 Nimisha Rimal. All rights reserved.</p>
+    </footer>
+
+<script>
+const roles = [
+    "BCA Student",
+    "Aspiring Web Developer",
+    "Frontend Developer",
+    "PHP Developer"
+];
+
+const typingElement = document.getElementById("typing-text");
+
+let roleIndex = 0;
+let charIndex = 0;
+let deleting = false;
+
+function typeEffect() {
+    const currentRole = roles[roleIndex];
+
+    typingElement.textContent = currentRole.substring(0, charIndex);
+
+    if (!deleting) {
+        charIndex++;
+
+        if (charIndex > currentRole.length) {
+            deleting = true;
+            setTimeout(typeEffect, 1200);
+            return;
+        }
+    } else {
+        charIndex--;
+
+        if (charIndex < 0) {
+            deleting = false;
+            roleIndex = (roleIndex + 1) % roles.length;
+            charIndex = 0;
+        }
+    }
+
+    setTimeout(typeEffect, deleting ? 50 : 100);
+}
+
+typeEffect();
+</script>
 </body>
 </html>

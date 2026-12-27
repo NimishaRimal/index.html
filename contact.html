@@ -1,44 +1,140 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <title>Contact-Nimisha</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Nimisha Rimal for collaboration and opportunities.">
+    <title>Contact | Nimisha Rimal</title>
     <link rel="stylesheet" href="mine.css">
 </head>
+
 <body>
+
+    <!-- Navigation -->
     <nav>
-        <h1>Nimisha Rimal</h1>
+        <h1>Nimisha<span>.</span></h1>
+
         <ul>
-            <li><a href="Mine_portfolio.html">Home</a></li>
-            <li><a href="Mine_portfolio.html#about">About</a></li>
-            <li><a href="Mine_portfolio.html#skills">Skills</a></li>
-            <li><a href="Mine_portfolio.html#projects">Projects</a></li>
-            <li><a href="contact.html">Contacts</a></li>
-            <li><a href="Cv.pdf" target="_blank">View CV</a></li>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="index.html#skills">Skills</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="Cv.pdf" target="_blank">My CV ↗</a></li>
         </ul>
     </nav>
 
-<section class="contact-section">
-    <h2>Contact Me</h2>
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
 
-    <p>Feel free to contact me for collaboration, questions, or ideas 💡.</p>
+        <p class="section-tag">GET IN TOUCH</p>
 
-    <form class="contact-form">
-        <input type="text" placeholder="Enter your name" required><br>
-        <input type="email" placeholder="Enter your email" required><br>
-        <textarea rows="5" placeholder="Your message"></textarea><br>
-        <button type="submit">Send Message</button>
-    </form>
+        <h2>Let's Connect!</h2>
 
-    <div class="contact-card">
+        <p>
+            Have a question, project idea or collaboration opportunity?
+            I'd love to hear from you.
+        </p>
 
-    <p><b>📧 Email:</b> <a href="mailto:rimalnimisha@gmail.com">Message Me</a></p>
-    <a class="whatsapp-float" href="https://wa.me/9779805638261" target="_blank">💬 WhatsApp</a>
-    <p><b>GitHub:</b> <a href="https://github.com/NimishaRimal" target="_blank">Visit</a></p>
-    <p><b>LinkedIn:</b> <a href="https://linkedin.com" target="_blank">Visit</a></p>
-    </div>
-</section>
+        <!-- Contact Form -->
+        <form class="contact-form" id="contactForm">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Your Name"
+                required>
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Your Email"
+                required>
+
+            <textarea
+                id="message"
+                rows="6"
+                placeholder="Write your message..."
+                required></textarea>
+
+            <button type="submit">Send Message ↗</button>
+
+        </form>
+
+        <!-- Contact Information -->
+        <div class="contact-card">
+
+            <h3>Other Ways to Reach Me</h3>
+
+            <p>
+                📧 Email:
+                <a href="mailto:rimalnimisha@gmail.com">
+                    rimalnimisha@gmail.com
+                </a>
+            </p>
+
+            <p>
+                💬 WhatsApp:
+                <a href="https://wa.me/9779805638261"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Let's Chat
+                </a>
+            </p>
+
+            <p>
+                💻 GitHub:
+                <a href="https://github.com/NimishaRimal"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Visit My GitHub
+                </a>
+            </p>
+
+            <p>
+                🔗 LinkedIn:
+                <a href="https://www.linkedin.com/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Visit LinkedIn
+                </a>
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Designed & Built by Nimisha Rimal</p>
+        <p>© 2026 Nimisha Rimal. All rights reserved.</p>
+    </footer>
+
+    <!-- Email Form Functionality -->
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const message = document.getElementById("message").value.trim();
+
+            const subject = encodeURIComponent("Portfolio Contact from " + name);
+
+            const body = encodeURIComponent(
+                "Name: " + name +
+                "\nEmail: " + email +
+                "\n\nMessage:\n" + message
+            );
+
+            window.location.href =
+                "mailto:rimalnimisha@gmail.com?subject=" +
+                subject + "&body=" + body;
+
+        });
+    </script>
 
 </body>
 </html>
-       
-    
